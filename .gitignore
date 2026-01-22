@@ -1,0 +1,9 @@
+spreadsheets/*/*
+!spreadsheets/*/README.md
+venv/
+**/__pycache__
+.idea/
+.env
+
+lib/authors.py
+redfin_agents.xlsx
